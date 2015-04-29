@@ -1,5 +1,3 @@
-## Overview
-
 ### Controls
 
 Every thing, well almost everything is a control. A page, a navbar, a button, a textbox, etc., etc. The difference is when you create any of these controls as a stand alone component or as a child inside the body of another control, which is a component.
@@ -20,7 +18,7 @@ Or create a navbar:
 
 ```
 
-As you may guess, to create a control as a component you call its macro form as **def_name-of-control_**. And you must remember to include it in your namespace. Like this:
+As you may guess, to create a control as a component you call its macro form as **def _name-of-control_**. And you must remember to include it in your namespace. Like this:
 
 ```clojure
 (ns my-example.core
@@ -51,6 +49,6 @@ So what about the body? The body is just a resemblance of Om's, or better said, 
 
 ```
 
-### Children
+#### Children
 
 TODO
