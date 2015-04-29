@@ -18,7 +18,7 @@ Or create a navbar:
 
 ```
 
-As you may guess, to create a control as a component you call its macro form as **def _name-of-control_**. And you must remember to include it in your namespace. Like this:
+As you may guess, to create a control as a component you call its macro form as **def**__*name-of-control*__. And you must remember to include it in your namespace. Like this:
 
 ```clojure
 (ns my-example.core
