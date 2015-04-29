@@ -1,6 +1,6 @@
 ### Controls
 
-Every thing, well almost everything is a control. A page, a navbar, a button, a textbox, etc., etc. The difference is when you create any of these controls as a stand alone component or as a child inside the body of another control, which is a component.
+Everything, well almost everything is a control. A page, a navbar, a button, a textbox, etc., etc. The difference is when you create any of these controls as a stand alone component or as a child inside the body of another control, which is a component.
 
 #### Components
 
