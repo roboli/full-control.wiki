@@ -50,3 +50,7 @@ So what about the body? The body is just a resemblance of Om's, or better said, 
   (will-unmount [] ...))
 
 ```
+
+### Children
+
+TODO
