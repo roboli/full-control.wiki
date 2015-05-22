@@ -67,15 +67,15 @@ Here we create two controls, a paragraph, using the tag "p" and a button, using 
 (tag attributes body)
 ```
 
-A tag is what a tag is in Om or React, an a (anchor),  p (paragraph), div, button, table, etc., etc., with additional tags like btn that is just a button with its class attribute set to bootstrap's "btn btn-default" class names. The attributes is just a map which contains just that, attributes for the tag in cuestion, can be the class-name or the on-click attribute. Other special attributes exists and their use is to define the appearence or behavior of the tag. Finally we have the body and it can be compose of other tags.
+A `tag` is what a tag is in Om or React, an a (anchor),  p (paragraph), div, button, table, etc., etc., with additional tags like btn, that is, a button with its class attribute set to bootstrap's "btn btn-default" class names. The `attributes` is just a map which contains just that, attributes for the tag in cuestion, can be the class-name or the on-click attribute. Other special attributes exists and their use is to define the appearence or behavior of the tag. Finally we have the `body` and it can be a tag or many more tags.
 
 To give behavior to a btn we write:
 
-```
+```clojure
 (btn {:on-click #(js/alert "Hello!")} "Greet")
 ```
 
-Of course there are many, many more tags. And full-control make use of them all. Just as in HTML, some tags make sense depending their position in a document. So some tags are only available were they have a meaning. For this to work, there is a hierarchy.
+Of course there are many, many more tags. And full-control tries to make use of all of them. Just as in HTML, some tags make sense depending their position in a document. So some tags are only available were they have a meaning. For this to work, there is a hierarchy.
 
 ### Hierarchy
 
