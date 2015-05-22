@@ -77,6 +77,6 @@ To give behavior to a btn we write:
 
 Of course there are many, many more tags. And full-control tries to make use of all of them. Just as in HTML, some tags make sense depending their position in a document. So some tags are only available were they have a meaning. For this to work, there is a hierarchy.
 
-### Hierarchy
+#### Hierarchy
 
 TODO
