@@ -42,7 +42,6 @@ So what about the body? The body is just a resemblance of Om's, or better said, 
   (will-receive-props [next-props] ...)
   (will-update [next-props next-state] ...)
   (did-update [prev-props prev-state] ...)
-  (render [] ...)
   (render-state [state] ...)
   (display-name [] ...)
   (will-unmount [] ...))
